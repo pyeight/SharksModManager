@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Installer", "Installer\Installer.csproj", "{399C7494-1086-4283-9AD5-8B607D26307F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CatalogSign", "CatalogSign\CatalogSign.csproj", "{7E0C6A52-5B0B-4E0C-9B63-2F6D1C8A4D11}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{399C7494-1086-4283-9AD5-8B607D26307F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{399C7494-1086-4283-9AD5-8B607D26307F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{399C7494-1086-4283-9AD5-8B607D26307F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{399C7494-1086-4283-9AD5-8B607D26307F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7E0C6A52-5B0B-4E0C-9B63-2F6D1C8A4D11}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7E0C6A52-5B0B-4E0C-9B63-2F6D1C8A4D11}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7E0C6A52-5B0B-4E0C-9B63-2F6D1C8A4D11}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7E0C6A52-5B0B-4E0C-9B63-2F6D1C8A4D11}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

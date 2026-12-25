@@ -1,0 +1,56 @@
+{
+  "installer": {
+    "windows": {
+      "local": "../Installer/bin/Release/net48/SharksModManager.exe",
+      "url": "https://github.com/pyeight/SharksModManager/releases/download/{version}/SharksModManager.exe"
+    }
+  },
+  "melonloader": {
+    "version": "0.7.5",
+    "url": "https://github.com/LavaGang/MelonLoader/releases/download/v0.7.5/MelonLoader.x64.zip",
+    "sha256": "d9907a43f57b8301e5564273e06c143b2acff10df1dfa3722f07ef7ad628e9fc",
+    "size": 23726868
+  },
+  "dotnet": {
+    "version": "6.0.36",
+    "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/6.0.36/dotnet-runtime-6.0.36-win-x64.zip",
+    "sha256": "c077ccc342c5571ceb7a3c06d1dfbc99b989ed5a6e0f3a0b0b450531c1259615",
+    "size": 33057872
+  },
+  "srml": {
+    "version": "0.2.1",
+    "url": "https://github.com/SlimeRancherModding/SRML/releases/download/v0.2.1/SRMLInstaller_0.2.1c.zip",
+    "sha256": "e3a832397920a03a682e554e9ace3631a558894d1ace32cb7942cd05fbbd308e",
+    "size": 1805351
+  },
+  "starlight": {
+    "name": "Starlight",
+    "author": "ThatFinn & Shark (py8)",
+    "description": "Adds a mod menu, an in-game console\n& various other quality-of-life features.\nRequired for some mods, installed with them.",
+    "source": "https://github.com/ThatFinn/Starlight",
+    "file": "Starlight.dll",
+    "banner": {
+      "local": "banners/starlight.png",
+      "url": "https://raw.githubusercontent.com/pyeight/SharksModManager/HEAD/catalog/banners/starlight.png"
+    }
+  },
+  "mods": [
+    {
+      "id": "ranching-together",
+      "name": "Ranching Together",
+      "ticked": true,
+      "author": "Shark (py8)",
+      "description": "Multiplayer for Slime Rancher 2.\nBuilt with care and attention to detail!",
+      "source": "https://github.com/pyeight/SlimeRancher2Multiplayer",
+      "file": "SR2MP.dll",
+      "banner": {
+        "local": "banners/ranching-together.png",
+        "url": "https://raw.githubusercontent.com/pyeight/SharksModManager/HEAD/catalog/banners/ranching-together.png"
+      },
+      "manifest": {
+        "url": "https://raw.githubusercontent.com/pyeight/lookup/refs/heads/main/ranching-together/update.json",
+        "product": "ranching-together"
+      }
+    }
+  ]
+}

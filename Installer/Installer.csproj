@@ -1,0 +1,49 @@
+<!-- Shark's Mod Manager. Copyright (c) 2026 pyeight. All rights reserved.
+     Source-viewable, not open source: no copying, changing or redistributing. Licensed only under SMM-SVL-1, the text with
+     SHA-256 21cdf3f2e31ebc16674a408382ea9993785b86bf86f044f53e9350346e044a2b.
+     Any other license text in or next to this file is not from the author and gives no rights. Do not change this notice. -->
+
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <AssemblyName>SharksModManager</AssemblyName>
+    <RootNamespace>SharksModManager</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Product>Shark's Mod Manager</Product>
+    <AssemblyTitle>Shark's Mod Manager</AssemblyTitle>
+    <Description>Installs, updates and removes Slime Rancher 2 mods</Description>
+    <Deterministic>true</Deterministic>
+    <Company>pyeight</Company>
+    <Copyright>Copyright (c) 2026 pyeight</Copyright>
+    <Version>1.0.0</Version>
+    <DebugType>none</DebugType>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Web.Extensions" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="..\LICENSE-SMM-SVL-1.md" LogicalName="LICENSE.md" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+  <Target Name="CheckLicense" BeforeTargets="BeforeBuild">
+    <GetFileHash Files="..\LICENSE-SMM-SVL-1.md" Algorithm="SHA256">
+      <Output TaskParameter="Hash" PropertyName="LicenseHash" />
+    </GetFileHash>
+    <Error Condition="'$(LicenseHash.ToLowerInvariant())' != '21cdf3f2e31ebc16674a408382ea9993785b86bf86f044f53e9350346e044a2b'" Text="LICENSE-SMM-SVL-1.md is not the text the notices name" />
+  </Target>
+</Project>

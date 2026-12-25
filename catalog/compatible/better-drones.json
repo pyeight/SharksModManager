@@ -1,0 +1,17 @@
+{
+  "id": "better-drones",
+  "name": "Better Drones",
+  "author": "Shark (py8)",
+  "description": "Explorer Drones fly to plorts and resource nodes and pick them up,\ninstead of gathering resources out of thin air.",
+  "source": "https://github.com/pyeight/BetterDrones",
+  "file": "BetterDrones.dll",
+  "banner": {
+    "local": "banners/better-drones.png",
+    "url": "https://raw.githubusercontent.com/pyeight/SharksModManager/HEAD/catalog/banners/better-drones.png"
+  },
+  "release": {
+    "version": "0.1.1",
+    "url": "https://github.com/pyeight/BetterDrones/releases/download/Beta_0.1.1/BetterDrones.dll",
+    "sha256": "b734909f1a09c58fb182dc336629a9c8a9d9dae727d46d7d2e6dfab208b5e86a"
+  }
+}

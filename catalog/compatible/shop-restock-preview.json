@@ -1,0 +1,17 @@
+{
+  "id": "shop-restock-preview",
+  "name": "Shop Restock Preview",
+  "author": "Shark (py8)",
+  "description": "Shows what a shop restocked right inside the restock notification,\nwith icons and prices.",
+  "source": "https://github.com/pyeight/ShopRestockPreview",
+  "file": "ShopRestockPreview.dll",
+  "banner": {
+    "local": "banners/shop-restock-preview.png",
+    "url": "https://raw.githubusercontent.com/pyeight/SharksModManager/HEAD/catalog/banners/shop-restock-preview.png"
+  },
+  "release": {
+    "version": "1.0.1",
+    "url": "https://github.com/pyeight/ShopRestockPreview/releases/download/Release_1.0.1/ShopRestockPreview.dll",
+    "sha256": "ce104200485ce8ee7e656769e03c480d3c8693704f95eb7000b1c87ccad0074e"
+  }
+}
